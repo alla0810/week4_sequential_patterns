@@ -14,7 +14,7 @@ This repository implements a **contiguous sequential pattern mining** algorithm 
 ## 📁 Files
 
 - `reviews_sample.txt` — input dataset (10,000 stemmed Yelp reviews; tokens are space-separated)
-- `patterns.txt` — output file of mined frequent patterns
+- `patterns.txt`, `answer.txt` — output file of mined frequent patterns
 - `week4_sequential_patterns.ipynb` — Jupyter notebook implementing the steps below
 
 
@@ -25,9 +25,9 @@ This repository implements a **contiguous sequential pattern mining** algorithm 
  - Read the input file
  - Tokenize each line
  - Count supports for all contiguous n-grams
- - Output frequent patterns with support ≥ 100 to `patterns.txt`
+ - Output frequent patterns with support ≥ 100 to `patterns.txt` and `answer.txt`
 
-3. Verify the `patterns.txt` file matches the required format.
+3. Verify the `patterns.txt` and `answer.txt` files match the required format.
 
 ## 📌 Notes
 
